@@ -1,0 +1,20 @@
+{
+  "name": "Naija Wire — Nigeria News Reader",
+  "short_name": "Naija Wire",
+  "description": "Live Nigerian news RSS reader aggregating 20 top Nigerian outlets with dual Nigeria (WAT) & Canada clocks, trending topics, 10-minute auto-refresh, saved reading list, and read-aloud audio.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f4ee",
+  "theme_color": "#005c38",
+  "categories": ["news", "magazines"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

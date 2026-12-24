@@ -1,0 +1,13 @@
+{
+  "name": "naija-wire-rss",
+  "version": "1.0.0",
+  "description": "Naija Wire — Nigeria News RSS Reader aggregating 20 top Nigerian news outlets with live Nigeria & Canada clocks, 10-minute auto-refresh, trending topics, and PWA offline support.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
